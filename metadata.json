@@ -1,0 +1,8 @@
+{
+  "name": "LUXFLIX",
+  "description": "A modern, mobile-first OTT streaming application with a Netflix-style UI, dark mode, and a comprehensive admin panel.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
